@@ -1,8 +1,8 @@
 class Nohead < Formula
   desc "Command-line interface for Nohead"
   homepage "https://nohead.io"
-  url "https://registry.npmjs.org/@nohead/cli/-/cli-0.16.0.tgz"
-  sha256 "a2fca62ea8e1dd43b855b59fc699ae6b030cff1aab3efeb15ec0de7ef5b6dbd5"
+  url "https://registry.npmjs.org/@nohead/cli/-/cli-0.17.0.tgz"
+  sha256 "de62775db65458b710ccb69a9371c6516fe2e70dc0e71f37f2f3c36d84bb2020"
   license "MIT"
 
   livecheck do
